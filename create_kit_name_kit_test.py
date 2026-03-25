@@ -135,7 +135,7 @@ def test_kit_without_parameters():
        "code": 400,
        "message": "No se han aprobado todos los parámetros requeridos"
    }
-    response = sender_stand_request.post_new_client_kit(token, current_body)
+    response = sender_stand_request.post_new_client_kit(current_body, token)
     # Agrega esta línea para ver qué código estás recibiendo
     print(f"Código de estado recibido: {response.status_code}")
     print(f"Respuesta completa: {response.json()}")
